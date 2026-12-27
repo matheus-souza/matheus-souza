@@ -18,7 +18,7 @@ Senior Android Engineer and tech lead from Brazil. I take large legacy apps and 
 |---|---|---|
 | [BuildBell](https://github.com/matheus-souza/build-bell) | Android Studio plugin that plays a sound when your Gradle build finishes. On the [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/32401). | Kotlin, IntelliJ Platform |
 | [Docker Android Build Tools](https://github.com/matheus-souza/docker-android-build-tools) | Docker image with the Android SDK and fastlane for CI. 400+ pulls on [Docker Hub](https://hub.docker.com/r/matheussouza/docker-android-build-tools). | Docker, GitHub Actions |
-| [Trakt for Android](https://github.com/trakt/trakt-android/pulls?q=is%3Apr+is%3Amerged+author%3Amatheus-souza) | Features merged into the official open-source Trakt client for Android and Android TV. | Kotlin |
+| Trakt: [Android](https://github.com/trakt/trakt-android/pulls?q=is%3Apr+is%3Amerged+author%3Amatheus-souza) and [web](https://github.com/trakt/trakt-web/pulls?q=is%3Apr+is%3Amerged+author%3Amatheus-souza) | Features merged into the official open-source Trakt clients for Android, Android TV and the web. | Kotlin, SvelteKit |
 | [InfraMap](https://github.com/matheus-souza/inframap) | Homelab infrastructure discovery and topology mapping. Work in progress. | Go, PostgreSQL, Compose Multiplatform |
 | [Spotify Playlist Manager](https://github.com/matheus-souza/spotify-playlist-manager) | Imports songs, albums and artists from a CSV into Spotify playlists, with resumable progress. | Python, Playwright, SQLite |
 
